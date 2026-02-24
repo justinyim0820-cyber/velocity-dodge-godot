@@ -183,11 +183,10 @@ func _draw() -> void:
 	# UI
 	var ui := "Score: %d   Best: %d   (R or Enter to restart)\nMove: Arrow Keys / WASD   Quit: Esc" % [score, best]
 	var font := ThemeDB.fallback_font
-drawdraw_string(font, Vector2(16, 26), ui, HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(0.95, 0.95, 0.95))
+	draw_string(font, Vector2(16, 26), ui, HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(0.95, 0.95, 0.95))
 
 	if game_over:
 		var msg := "GAME OVER\nPress R or Enter"
-	var font := ThemeDB.fallback_font
 		var size := 44
 		var lines := msg.split("\n")
 		var y := H * 0.5 - 20
